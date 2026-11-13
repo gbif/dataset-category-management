@@ -1,0 +1,182 @@
+term	term_as_sent_to_gbif_q
+survey	survey
+monitoring	monitoring
+inventory	inventory
+biodiversity assessment	"biodiversity assessment"
+baseline study	"baseline study"
+quadrat	quadrat
+releve	releve
+relevé	relevé
+transect	transect
+trawl	trawl
+census	census
+lter	lter
+elter	elter
+ilter	ilter
+electrofishing	electrofishing
+gillnet	gillnet
+gill net	"gill net"
+seine	seine
+dredge	dredge
+stock assessment	"stock assessment"
+reef check	"reef check"
+plankton tow	"plankton tow"
+time series	"time series"
+sampling effort	"sampling effort"
+sampling protocol	"sampling protocol"
+standardized sampling	"standardized sampling"
+bioblitz	bioblitz
+catch per unit effort	"catch per unit effort"
+cpue	cpue
+water framework directive	"water framework directive"
+marine strategy framework directive	"marine strategy framework directive"
+pitfall	pitfall
+malaise	malaise
+sweep net	"sweep net"
+sweep sampling	"sweep sampling"
+beating tray	"beating tray"
+light trap	"light trap"
+pan trap	"pan trap"
+yellow pan	"yellow pan"
+winkler	winkler
+berlese	berlese
+tullgren	tullgren
+soil core	"soil core"
+emergence trap	"emergence trap"
+sticky trap	"sticky trap"
+suction sampling	"suction sampling"
+pollard walk	"pollard walk"
+timed count	"timed count"
+canopy fogging	"canopy fogging"
+window trap	"window trap"
+pheromone trap	"pheromone trap"
+trap nest	"trap nest"
+soil fauna	"soil fauna"
+leaf litter	"leaf litter"
+hand collecting	"hand collecting"
+standard protocol	"standard protocol"
+trapping	"trapping"
+vegetation plot	"vegetation plot"
+permanent plot	"permanent plot"
+line intercept	"line intercept"
+braun-blanquet	"braun-blanquet"
+phytosociolog	phytosociolog
+tree census	"tree census"
+forest plot	"forest plot"
+basal area	"basal area"
+canopy cover	"canopy cover"
+cover abundance	"cover abundance"
+cover estimate	"cover estimate"
+pin-point	"pin-point"
+splot	splot
+subplot	"subplot"
+woody vegetation	"woody vegetation"
+habitat mapping	"habitat mapping"
+phytosociological	"phytosociological"
+species richness plot	"species richness plot"
+herbaceous layer	"herbaceous layer"
+understory	"understory"
+stem diameter	"stem diameter"
+dbh	"dbh"
+sporocarp	sporocarp
+mycolog	mycolog
+macrofungi	macrofungi
+macrofungal	"macrofungal"
+mushroom	mushroom
+fungal diversity	"fungal diversity"
+myxomycete	myxomycete
+slime mould	"slime mould"
+lichenolog	lichenolog
+epiphytic lichen	"epiphytic lichen"
+foray	"foray"
+forays	"forays"
+polypore	"polypore"
+agaric	"agaric"
+basidiomycete	"basidiomycete"
+ascomycete	"ascomycete"
+mycota	"mycota"
+funga	"funga"
+camera-trap	"camera-trap"
+live trap	"live trap"
+sherman trap	"sherman trap"
+mist net	"mist net"
+bat detector	"bat detector"
+passive acoustic	"passive acoustic"
+spotlighting	spotlighting
+mark-recapture	"mark-recapture"
+capture-mark-recapture	"capture-mark-recapture"
+distance sampling	"distance sampling"
+track plot	"track plot"
+dung count	"dung count"
+pellet count	"pellet count"
+hair tube	"hair tube"
+call survey	"call survey"
+call count	"call count"
+anuran call	"anuran call"
+cover board	"cover board"
+artificial refuge	"artificial refuge"
+trap-nights	"trap-nights"
+small mammal	"small mammal"
+point count	"point count"
+bird atlas	"bird atlas"
+bird census	"bird census"
+bird count	"bird count"
+waterbird count	"waterbird count"
+migration count	"migration count"
+territory mapping	"territory mapping"
+colony count	"colony count"
+colony census	"colony census"
+seabird colony	"seabird colony"
+nest box	"nest box"
+nest record	"nest record"
+constant effort site	"constant effort site"
+bird ringing	"bird ringing"
+bird banding	"bird banding"
+banding station	"banding station"
+mist netting	"mist netting"
+roost count	"roost count"
+flock count	"flock count"
+atlas project	"atlas project"
+garden bird	"garden bird"
+farmland bird	"farmland bird"
+common bird	"common bird"
+bird indicator	"bird indicator"
+seawatch	"seawatch"
+grab sample	"grab sample"
+van veen	"van veen"
+box corer	"box corer"
+sediment grab	"sediment grab"
+benthic sampling	"benthic sampling"
+plankton net	"plankton net"
+bongo net	"bongo net"
+kick net	"kick net"
+fyke net	"fyke net"
+drop net	"drop net"
+hydroacoustic	"hydroacoustic"
+settlement plate	"settlement plate"
+arms unit	"arms unit"
+ichthyoplankton	"ichthyoplankton"
+helcom	"helcom"
+ospar	"ospar"
+rivpacs	"rivpacs"
+benthic macroinvertebrate	"benthic macroinvertebrate"
+index of biotic integrity	"index of biotic integrity"
+fish index	"fish index"
+BITS	"BITS"
+IBTS	"IBTS"
+MEDITS	"MEDITS"
+systematic search	
+timed search	
+repeated visits	
+repeated sampling	
+weekly recording	
+fixed plot / fixed plots	
+fixed station	
+fixed transect	
+fixed route	
+monitoring programme / program / network	
+research cruise	
+sample plot	
+study plot	
+plot / plots (generic)	
+subplot	
