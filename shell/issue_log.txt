@@ -9406,3 +9406,10 @@ ea561160-b6db-4d6c-971f-f91afb6d2b3b	eDNA
 32e10e6f-6caf-4608-9561-1f08d0ded455	CitizenScience
 6ee7bd7f-3fc9-4e0d-9e09-06e7aaa0fae3	eDNA
 aa7cbc4c-9ce2-40ea-852c-08e7cc430e89	eDNA
+144dc327-e0b2-4b5b-9200-3427f5b849fa	CitizenScience
+67fc19f9-2fcd-4d61-a79b-faa3cce584a9	CitizenScience
+1facfa8b-5685-4122-b957-d1352989e04d	Tracking
+900eec6e-2e57-42c2-81ba-f8bde4092fc3	Tracking
+2db64061-28be-4b11-a382-38d2fe25c7a9	eDNA
+45d79c12-6943-4d9c-b625-76c6fbbe2d98	eDNA
+f6861cb1-0d50-437a-94c5-7ce21298bfa8	eDNA
