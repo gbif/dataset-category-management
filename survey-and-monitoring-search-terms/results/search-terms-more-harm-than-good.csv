@@ -1,0 +1,3 @@
+"term","total_datasets","true_positives","false_positives","net_false_positives","more_harm_than_good","needs_review","unreviewed","reviewed_datasets","false_positive_rate","precision"
+"mycolog",158,23,126,103,TRUE,9,0,149,0.845637583892617,0.154362416107383
+"lichenolog",11,3,8,5,TRUE,0,0,11,0.727272727272727,0.272727272727273

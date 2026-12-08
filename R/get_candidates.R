@@ -1,6 +1,7 @@
 
 library(rgbif)
 library(yaml)
+source(file.path("R", "search-term-matching.R"))
 
 # Parse command line arguments
 args <- commandArgs(trailingOnly = TRUE)
@@ -146,13 +147,13 @@ filter_by_description <- function(cand, category) {
         
         # Get all search terms (comma-separated)
         search_terms <- trimws(unlist(strsplit(cand$searchQuery[i], ",")))
+        search_terms <- search_terms[nzchar(search_terms)]
         title_lower <- tolower(cand$title[i])
         desc_lower <- cand$description[i]
         
-        # Check if any search term appears in title or description
+        # Require whole-term boundaries, allowing adjacent punctuation.
         any(sapply(search_terms, function(term) {
-            grepl(tolower(term), title_lower, fixed = TRUE) || 
-            grepl(tolower(term), desc_lower, fixed = TRUE)
+            any(matches_search_term(c(title_lower, desc_lower), term))
         }))
     })
     

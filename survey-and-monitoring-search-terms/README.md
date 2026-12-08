@@ -131,6 +131,155 @@ line breaks are replaced with spaces to keep one TSV line per dataset.
 datasets absent from the occurrence download; it is not a claim about event-only
 source data. The TSV is round-trip validated before replacing the review file.
 
+## Apply human-approved SurveyAndMonitoring categories
+
+The Bash script `shell/apply-survey-and-monitoring.sh` reads
+`sam-candidates - Datasets.tsv` and selects only rows with `1` in the first
+human-assessment column. It uses the verified final `gbifDatasetLink` column
+because other columns can be shifted. Quotes in this TSV are literal, not CSV
+quoting. Duplicate approved keys are processed only once.
+
+From the repository root:
+
+```sh
+bash shell/apply-survey-and-monitoring.sh
+bash shell/apply-survey-and-monitoring.sh --apply --limit 1
+bash shell/apply-survey-and-monitoring.sh --apply
+```
+
+The default is a preview with no API requests. `--apply` requires `curl`, `jq`,
+`awk`, `mktemp`, and the `GBIF_USER` and `GBIF_PWD` environment variables.
+Use `--input <path>` to select another TSV with the same first and last columns.
+Use `--limit <positive integer>` to cap the number of unlogged datasets processed
+in an apply run (for example, `--limit 1` for a single-dataset test). Without a
+limit, all remaining approved datasets are processed. In preview mode the limit
+caps the printed approved keys; preview does not consult the completion log.
+
+The script uses the GBIF API over HTTPS to append `SurveyAndMonitoring`,
+preserving other categories and dataset metadata, and adds a dataset comment
+pointing to [issue #9324](https://github.com/gbif/dataset-category-management/issues/9324).
+Already-present categories and identical comments are not duplicated.
+Unlike `update-category.sh`, it still adds a missing comment when the category
+already exists. It validates the entire input before making requests and stops
+on the first API failure. Earlier successful updates are not rolled back;
+rerunning can finish a missing comment without duplicating the category.
+
+Apply runs keep a completion log at `shell/survey-and-monitoring-completed.txt`,
+with one dataset key per line. A key is appended only after both its category
+and issue comment are confirmed. Subsequent apply runs skip logged keys without
+making API requests for them. If interrupted before logging a dataset, the next
+run checks its existing category and comments to finish any remaining work.
+Deleted GBIF datasets are skipped without category or comment writes. Their keys
+are recorded separately in `shell/survey-and-monitoring-deleted.txt`, not in the
+completion log. On subsequent runs their deletion status is checked again, so
+restored datasets can still be processed. Deleted datasets do not count toward
+the apply limit. The script also requires `grep` for deduplicating this log.
+Preview runs do not create or modify either updater log.
+Keep this log when resuming, and run only one instance at a time.
+The script rejects malformed or unterminated log entries before any API calls;
+inspect such an entry before correcting it. To recheck a completed dataset
+whose GBIF metadata was subsequently changed, remove its key from this log.
+
+It does not create or close GitHub issues or modify `issue_log.txt` or
+`checked_log.txt`. The completion log is separate from those candidate-exclusion
+logs and applies specifically to this category and issue #9324.
+
+## Prepare a separate review file for new candidates
+
+```sh
+Rscript survey-and-monitoring-search-terms/prepare-candidate-review.R
+```
+
+This writes `survey-and-monitoring-candidates-for-review.tsv` containing exactly
+the datasets in `../candidate-tsv/SurveyAndMonitoring.tsv`, in candidate order.
+The existing review TSV and candidate TSV are not modified, and no issues or
+dataset updates are created. Requires the existing `rgbif`, `readr`, `xml2`, and
+`stringi` packages.
+
+The new file includes blank human and AI assessment columns, dataset key/title/
+type, publisher key/name, description, whole-term-matched `searchTermsFound`,
+matching description excerpts, and a GBIF link. `searchQuery` preserves all
+original queries separately; not all of them necessarily match the metadata.
+Metadata is reused from the original review where possible, otherwise fetched
+using six workers and cached in `results/candidate-review-metadata.rds`.
+Failed requests stop generation without replacing the output; rerunning resumes
+from cached successes.
+
+Sampling protocol fields are reused only for datasets in the original review.
+For other datasets they remain blank, meaning **not checked**, not `FALSE`.
+No new occurrence download is submitted. Human and AI assessments are always
+blank so this is an independent review batch. The TSV is UTF-8, with literal
+quotes and one physical line per dataset, and is round-trip validated.
+
+## Analyze search-term quality
+
+Run the local analysis of `sam-candidates - Datasets.tsv`:
+
+```sh
+Rscript survey-and-monitoring-search-terms/analyze-search-terms.R
+```
+
+This requires R and the existing `yaml` package, and does not call any API or
+modify the source TSV or category config.
+It writes four UTF-8 CSV files in `results/`:
+
+- `search-term-quality.csv`: one row per observed term, ranked by the number of
+  false-positive datasets (descending), then false-positive rate (descending).
+  Includes total datasets, true positives (`human = 1`), false positives
+  (`human = 0`), needs review (`human = 2`), unreviewed (blank), and the number
+  with a definitive human decision, plus `net_false_positives`
+  (`false_positives - true_positives`) and `more_harm_than_good`.
+- `search-term-false-positives.csv`: each false-positive dataset/term pair with
+  its GBIF link, to inspect the datasets behind a poor-performing term.
+- `search-terms-more-harm-than-good.csv`: terms with more false positives than
+  true positives, ranked by excess false positives (descending), then
+  false-positive rate (descending).
+- `search-term-exclusive-datasets.csv`: all terms in the current
+  `category-configs/SurveyAndMonitoring.yaml`, ranked by exclusive dataset count
+  (ascending), then total matched datasets (ascending). Includes zero-match
+  terms, shared dataset counts, and the human assessments of exclusive datasets.
+
+An exclusive dataset matches exactly one of the currently configured terms in
+`searchTermsFound`. Removed terms (`mycolog`, `lichenolog`, and `count`) do not
+compete for exclusivity. Duplicate dataset/term pairs count once. A term with
+matches but zero exclusive datasets adds no distinct datasets beyond the other
+configured terms in this reviewed set. The positive/negative breakdown shows
+whether its exclusive contribution is useful. This is a one-term-at-a-time
+measure: removing several overlapping terms together can still lose datasets.
+It uses recorded description matches, not the original per-query GBIF exports.
+The other quality reports continue to include all observed terms.
+
+The harm comparison gives each true positive and false positive equal weight.
+A positive `net_false_positives` means more harm than good; zero is a tie, and a
+negative value means more true positives than false positives. Needs-review and
+blank assessments contribute to neither side. This avoids labeling a high-volume
+term as harmful solely because it produces many false positives while producing
+even more true positives. It is not a recommendation to remove a term without
+checking overlap with other terms and the cost of missing useful datasets.
+
+False-positive rate is `false_positives / (false_positives + true_positives)`;
+precision is the complementary proportion of true positives. Both are fractions
+from 0 to 1, left blank when there are no definitive human decisions. Needs-review
+and blank assessments are excluded from these denominators. Use the reviewed
+dataset count alongside rates to avoid overinterpreting rarely matched terms.
+
+Terms are split on semicolons, trimmed and lowercased. Each dataset is counted
+once per term, including when terms or dataset rows repeat; conflicting human
+assessments for a repeated key stop the analysis. Empty term lists are reported
+and excluded. Dataset keys come from the final verified GBIF links to avoid
+shifted metadata columns, and quotes are read literally.
+
+A dataset matching several terms contributes to each of those terms. This
+measures association with false positives in the reviewed candidate set, not
+which term originally retrieved a dataset, nor which term caused a bad match.
+Counts across terms therefore must not be summed as distinct datasets.
+
+Focused checks:
+
+```sh
+Rscript survey-and-monitoring-search-terms/analyze-search-terms.test.R
+```
+
 ## AI assessment of SurveyAndMonitoring membership
 
 Requires Node.js 22+ and `OPENAI_API_KEY` in the environment. No npm dependencies

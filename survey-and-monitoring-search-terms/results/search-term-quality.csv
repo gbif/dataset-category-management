@@ -1,0 +1,169 @@
+"term","total_datasets","true_positives","false_positives","net_false_positives","more_harm_than_good","needs_review","unreviewed","reviewed_datasets","false_positive_rate","precision"
+"count",1960,1359,548,-811,FALSE,53,0,1907,0.287362349239643,0.712637650760357
+"survey",3274,2986,229,-2757,FALSE,59,0,3215,0.0712286158631415,0.928771384136858
+"lter",543,341,161,-180,FALSE,41,0,502,0.320717131474104,0.679282868525896
+"mycolog",158,23,126,103,TRUE,9,0,149,0.845637583892617,0.154362416107383
+"relevé",636,489,95,-394,FALSE,52,0,584,0.162671232876712,0.837328767123288
+"monitoring",2247,2087,90,-1997,FALSE,70,0,2177,0.041341295360588,0.958658704639412
+"inventory",472,407,52,-355,FALSE,13,0,459,0.113289760348584,0.886710239651416
+"plot",506,455,38,-417,FALSE,13,0,493,0.077079107505071,0.922920892494929
+"seine",221,181,35,-146,FALSE,5,0,216,0.162037037037037,0.837962962962963
+"transect",1321,1283,29,-1254,FALSE,9,0,1312,0.0221036585365854,0.977896341463415
+"transects",654,630,17,-613,FALSE,7,0,647,0.0262751159196291,0.973724884080371
+"census",239,215,15,-200,FALSE,9,0,230,0.0652173913043478,0.934782608695652
+"ilter",160,146,12,-134,FALSE,2,0,158,0.0759493670886076,0.924050632911392
+"monitoring program",581,561,12,-549,FALSE,8,0,573,0.0209424083769634,0.979057591623037
+"elter",48,38,10,-28,FALSE,0,0,48,0.208333333333333,0.791666666666667
+"lichenolog",11,3,8,5,TRUE,0,0,11,0.727272727272727,0.272727272727273
+"trawl",372,356,8,-348,FALSE,8,0,364,0.021978021978022,0.978021978021978
+"arms",74,62,7,-55,FALSE,5,0,69,0.101449275362319,0.898550724637681
+"trapping",139,134,5,-129,FALSE,0,0,139,0.0359712230215827,0.964028776978417
+"phytosociolog",131,108,4,-104,FALSE,19,0,112,0.0357142857142857,0.964285714285714
+"plots",325,320,4,-316,FALSE,1,0,324,0.0123456790123457,0.987654320987654
+"bird atlas",38,32,3,-29,FALSE,3,0,35,0.0857142857142857,0.914285714285714
+"foray",5,2,2,0,FALSE,1,0,4,0.5,0.5
+"forays",5,2,2,0,FALSE,1,0,4,0.5,0.5
+"biodiversity assessment",28,23,2,-21,FALSE,3,0,25,0.08,0.92
+"phytosociological",28,26,2,-24,FALSE,0,0,28,0.0714285714285714,0.928571428571429
+"malaise trap",49,46,2,-44,FALSE,1,0,48,0.0416666666666667,0.958333333333333
+"dredge",75,72,2,-70,FALSE,1,0,74,0.027027027027027,0.972972972972973
+"pitfall trap",90,88,2,-86,FALSE,0,0,90,0.0222222222222222,0.977777777777778
+"pitfall",122,120,2,-118,FALSE,0,0,122,0.0163934426229508,0.983606557377049
+"malaise",172,169,2,-167,FALSE,1,0,171,0.0116959064327485,0.988304093567251
+"long-term monitoring",367,365,2,-363,FALSE,0,0,367,0.00544959128065395,0.994550408719346
+"bird banding",7,6,1,-5,FALSE,0,0,7,0.142857142857143,0.857142857142857
+"pitfall trapping",10,9,1,-8,FALSE,0,0,10,0.1,0.9
+"catch per unit effort",11,10,1,-9,FALSE,0,0,11,0.0909090909090909,0.909090909090909
+"forest inventory",18,17,1,-16,FALSE,0,0,18,0.0555555555555556,0.944444444444444
+"gillnet",23,20,1,-19,FALSE,2,0,21,0.0476190476190476,0.952380952380952
+"stock assessment",21,20,1,-19,FALSE,0,0,21,0.0476190476190476,0.952380952380952
+"standardized sampling",22,21,1,-20,FALSE,0,0,22,0.0454545454545455,0.954545454545455
+"camera-trap",24,23,1,-22,FALSE,0,0,24,0.0416666666666667,0.958333333333333
+"gill net",35,34,1,-33,FALSE,0,0,35,0.0285714285714286,0.971428571428571
+"vegetation plot",36,35,1,-34,FALSE,0,0,36,0.0277777777777778,0.972222222222222
+"van veen",42,41,1,-40,FALSE,0,0,42,0.0238095238095238,0.976190476190476
+"light trap",45,44,1,-43,FALSE,0,0,45,0.0222222222222222,0.977777777777778
+"distance sampling",54,53,1,-52,FALSE,0,0,54,0.0185185185185185,0.981481481481482
+"monitoring programme",74,71,1,-70,FALSE,2,0,72,0.0138888888888889,0.986111111111111
+"line transect",102,100,1,-99,FALSE,1,0,101,0.0099009900990099,0.99009900990099
+"acoustic monitoring",36,36,0,-36,FALSE,0,0,36,0,1
+"amphibian monitoring",1,1,0,-1,FALSE,0,0,1,0,1
+"autonomous reef monitoring",14,14,0,-14,FALSE,0,0,14,0,1
+"bait trap",4,4,0,-4,FALSE,0,0,4,0,1
+"baseline study",8,8,0,-8,FALSE,0,0,8,0,1
+"bat detector",21,21,0,-21,FALSE,0,0,21,0,1
+"beam trawl",39,39,0,-39,FALSE,0,0,39,0,1
+"beating tray",1,1,0,-1,FALSE,0,0,1,0,1
+"belt transect",15,15,0,-15,FALSE,0,0,15,0,1
+"benthic monitoring",2,2,0,-2,FALSE,0,0,2,0,1
+"benthic sampling",6,6,0,-6,FALSE,0,0,6,0,1
+"berlese",6,6,0,-6,FALSE,0,0,6,0,1
+"bioblitz",39,39,0,-39,FALSE,0,0,39,0,1
+"bird census",34,34,0,-34,FALSE,0,0,34,0,1
+"bird count",26,25,0,-25,FALSE,1,0,25,0,1
+"bird monitoring",87,87,0,-87,FALSE,0,0,87,0,1
+"bird ringing",14,14,0,-14,FALSE,0,0,14,0,1
+"bongo net",26,26,0,-26,FALSE,0,0,26,0,1
+"bottom trawl",61,60,0,-60,FALSE,1,0,60,0,1
+"box corer",10,10,0,-10,FALSE,0,0,10,0,1
+"box trap",12,12,0,-12,FALSE,0,0,12,0,1
+"braun-blanquet",21,21,0,-21,FALSE,0,0,21,0,1
+"call count",1,1,0,-1,FALSE,0,0,1,0,1
+"camera trap",72,71,0,-71,FALSE,1,0,71,0,1
+"camera trapping",19,19,0,-19,FALSE,0,0,19,0,1
+"canopy cover",3,3,0,-3,FALSE,0,0,3,0,1
+"colony census",1,1,0,-1,FALSE,0,0,1,0,1
+"colony count",1,1,0,-1,FALSE,0,0,1,0,1
+"coral reef monitoring",34,34,0,-34,FALSE,0,0,34,0,1
+"cover board",1,1,0,-1,FALSE,0,0,1,0,1
+"cover estimate",5,5,0,-5,FALSE,0,0,5,0,1
+"drift fence",3,3,0,-3,FALSE,0,0,3,0,1
+"drop net",4,4,0,-4,FALSE,0,0,4,0,1
+"electrofishing",20,20,0,-20,FALSE,0,0,20,0,1
+"emergence trap",1,1,0,-1,FALSE,0,0,1,0,1
+"fixed plot",1,1,0,-1,FALSE,0,0,1,0,1
+"fixed plots",1,1,0,-1,FALSE,0,0,1,0,1
+"fixed route",8,8,0,-8,FALSE,0,0,8,0,1
+"fixed station",14,14,0,-14,FALSE,0,0,14,0,1
+"fixed transect",20,20,0,-20,FALSE,0,0,20,0,1
+"flight interception",13,13,0,-13,FALSE,0,0,13,0,1
+"floristic inventory",16,16,0,-16,FALSE,0,0,16,0,1
+"forest dynamics plot",1,1,0,-1,FALSE,0,0,1,0,1
+"forest monitoring",4,4,0,-4,FALSE,0,0,4,0,1
+"forest plot",27,27,0,-27,FALSE,0,0,27,0,1
+"fungal monitoring",1,1,0,-1,FALSE,0,0,1,0,1
+"funnel trap",4,4,0,-4,FALSE,0,0,4,0,1
+"fyke net",7,7,0,-7,FALSE,0,0,7,0,1
+"grab sample",25,25,0,-25,FALSE,0,0,25,0,1
+"hand collecting",2,2,0,-2,FALSE,0,0,2,0,1
+"hand collection",4,4,0,-4,FALSE,0,0,4,0,1
+"harp trap",3,3,0,-3,FALSE,0,0,3,0,1
+"hydroacoustic",3,3,0,-3,FALSE,0,0,3,0,1
+"kick net",1,1,0,-1,FALSE,0,0,1,0,1
+"line intercept",1,1,0,-1,FALSE,0,0,1,0,1
+"live trap",20,20,0,-20,FALSE,0,0,20,0,1
+"live trapping",2,2,0,-2,FALSE,0,0,2,0,1
+"mark-recapture",9,9,0,-9,FALSE,0,0,9,0,1
+"migration count",2,2,0,-2,FALSE,0,0,2,0,1
+"mist net",22,22,0,-22,FALSE,0,0,22,0,1
+"mist netting",5,5,0,-5,FALSE,0,0,5,0,1
+"monitoring network",53,53,0,-53,FALSE,0,0,53,0,1
+"monitoring scheme",35,33,0,-33,FALSE,2,0,33,0,1
+"national forest inventory",9,9,0,-9,FALSE,0,0,9,0,1
+"nest monitoring",2,1,0,-1,FALSE,1,0,1,0,1
+"otter trawl",23,23,0,-23,FALSE,0,0,23,0,1
+"pan trap",21,21,0,-21,FALSE,0,0,21,0,1
+"passive acoustic",44,44,0,-44,FALSE,0,0,44,0,1
+"pellet count",2,2,0,-2,FALSE,0,0,2,0,1
+"permanent plot",25,25,0,-25,FALSE,0,0,25,0,1
+"permanent plots",22,22,0,-22,FALSE,0,0,22,0,1
+"phytoplankton monitoring",8,8,0,-8,FALSE,0,0,8,0,1
+"plankton net",39,39,0,-39,FALSE,0,0,39,0,1
+"plankton tow",3,3,0,-3,FALSE,0,0,3,0,1
+"point count",64,64,0,-64,FALSE,0,0,64,0,1
+"point intercept",1,1,0,-1,FALSE,0,0,1,0,1
+"pollard walk",8,8,0,-8,FALSE,0,0,8,0,1
+"quadrat",113,113,0,-113,FALSE,0,0,113,0,1
+"quadrats",71,71,0,-71,FALSE,0,0,71,0,1
+"raptor count",1,1,0,-1,FALSE,0,0,1,0,1
+"reef monitoring",50,50,0,-50,FALSE,0,0,50,0,1
+"releve",45,41,0,-41,FALSE,4,0,41,0,1
+"repeated sampling",6,6,0,-6,FALSE,0,0,6,0,1
+"research cruise",44,44,0,-44,FALSE,0,0,44,0,1
+"ringing scheme",1,1,0,-1,FALSE,0,0,1,0,1
+"river monitoring",4,4,0,-4,FALSE,0,0,4,0,1
+"roost count",1,1,0,-1,FALSE,0,0,1,0,1
+"sample plot",21,21,0,-21,FALSE,0,0,21,0,1
+"seabird monitoring",1,1,0,-1,FALSE,0,0,1,0,1
+"seagrass monitoring",4,4,0,-4,FALSE,0,0,4,0,1
+"sediment grab",11,11,0,-11,FALSE,0,0,11,0,1
+"settlement plate",2,2,0,-2,FALSE,0,0,2,0,1
+"sherman trap",5,5,0,-5,FALSE,0,0,5,0,1
+"soil core",13,13,0,-13,FALSE,0,0,13,0,1
+"spotlighting",1,1,0,-1,FALSE,0,0,1,0,1
+"standardised sampling",8,8,0,-8,FALSE,0,0,8,0,1
+"sticky trap",2,2,0,-2,FALSE,0,0,2,0,1
+"strip transect",10,10,0,-10,FALSE,0,0,10,0,1
+"study plot",5,5,0,-5,FALSE,0,0,5,0,1
+"subplot",26,26,0,-26,FALSE,0,0,26,0,1
+"sweep net",13,13,0,-13,FALSE,0,0,13,0,1
+"sweep sampling",1,1,0,-1,FALSE,0,0,1,0,1
+"systematic search",2,1,0,-1,FALSE,1,0,1,0,1
+"territory mapping",10,10,0,-10,FALSE,0,0,10,0,1
+"timed count",1,1,0,-1,FALSE,0,0,1,0,1
+"timed search",7,7,0,-7,FALSE,0,0,7,0,1
+"track plot",1,1,0,-1,FALSE,0,0,1,0,1
+"trap-nights",2,2,0,-2,FALSE,0,0,2,0,1
+"trap nest",2,2,0,-2,FALSE,0,0,2,0,1
+"trap night",2,2,0,-2,FALSE,0,0,2,0,1
+"trapping grid",10,10,0,-10,FALSE,0,0,10,0,1
+"tree census",3,3,0,-3,FALSE,0,0,3,0,1
+"tullgren",10,10,0,-10,FALSE,0,0,10,0,1
+"underwater visual census",29,29,0,-29,FALSE,0,0,29,0,1
+"vegetation classification",4,4,0,-4,FALSE,0,0,4,0,1
+"vegetation monitoring",7,7,0,-7,FALSE,0,0,7,0,1
+"visual census",40,40,0,-40,FALSE,0,0,40,0,1
+"waterbird census",25,25,0,-25,FALSE,0,0,25,0,1
+"waterbird count",4,4,0,-4,FALSE,0,0,4,0,1
+"window trap",17,17,0,-17,FALSE,0,0,17,0,1
+"yellow pan",7,7,0,-7,FALSE,0,0,7,0,1
