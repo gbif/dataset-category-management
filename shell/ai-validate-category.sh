@@ -42,7 +42,7 @@ for arg in "$@"; do
         echo "  $0 --force 123           # Re-validate issue #123 even if already validated"
         echo "  $0 eDNA 456              # Validate issue #456 for eDNA category only"
         echo ""
-        echo "Categories: CitizenScience, eDNA, Tracking, Gridded"
+        echo "Categories: CitizenScience, eDNA, Tracking, Gridded, SurveyAndMonitoring"
         echo ""
         echo "Labels applied:"
         echo "  - ai-add-category: Issue belongs to the category (should be added)"
@@ -126,6 +126,9 @@ get_category_description() {
             ;;
         "Gridded")
             echo "Systematically sampled data using grid-based sampling methods"
+            ;;
+        "SurveyAndMonitoring")
+            echo "Dataset generated through a systematic effort to collect information about the biological organisms in a specific area at a given time following one or more documented protocol. The dataset may include information collected during a single survey effort or from multiple, repeated visits to the same site(s) at different times. A SurveyAndMonitoring dataset may or may not have an explicitly defined target; and it may or may not have associated organismal occurrence records."
             ;;
         *)
             echo "Unknown category"
@@ -234,7 +237,7 @@ else
         categories=("$CATEGORY_FILTER")
     else
         echo "Starting AI category validation for all categories..."
-        categories=("CitizenScience" "eDNA" "Tracking" "Gridded")
+        categories=("CitizenScience" "eDNA" "Tracking" "Gridded" "SurveyAndMonitoring")
     fi
 fi
 
@@ -308,11 +311,11 @@ if [ "$SINGLE_ISSUE_MODE" = true ]; then
     
     # Determine which categories to validate
     issue_categories=$(echo "$issue_json" | jq -r '.labels[].name' | \
-        grep -E '^(CitizenScience|eDNA|Tracking|Gridded)$')
+        grep -E '^(CitizenScience|eDNA|Tracking|Gridded|SurveyAndMonitoring)$')
     
     if [ -z "$issue_categories" ]; then
         echo "Error: Issue #$ISSUE_NUMBER has no category labels to validate."
-        echo "Available categories: CitizenScience, eDNA, Tracking, Gridded"
+        echo "Available categories: CitizenScience, eDNA, Tracking, Gridded, SurveyAndMonitoring"
         exit 1
     fi
     
